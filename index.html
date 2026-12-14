@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171819">
+  <title>Pavel Balicki — Coming Soon</title>
+  <link rel="preload" href="media/mono.ttf" as="font" type="font/ttf" crossorigin>
+  <script>
+    // Start the deadline before styles and deferred scripts can delay first paint.
+    if (matchMedia('(max-width: 768px), (pointer: coarse)').matches &&
+        !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const root = document.documentElement;
+      root.classList.add('mobile-intro', 'waiting', 'pending-video');
+      setTimeout(() => root.classList.remove('waiting'), 1000);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="script.js?v=5" defer></script>
+</head>
+<body>
+  <video aria-hidden="true" autoplay muted loop playsinline preload="auto"
+         poster="media/start.jpg" src="media/background.mp4?v=3"></video>
+  <main>
+    <header>/Pavel Balicki/</header>
+    <h1 lang="en" aria-label="Coming soon">
+      <span class="track" aria-hidden="true"><span>Coming soon</span></span>
+    </h1>
+    <footer>
+      Сайт в разработке и скоро откроется. За подробностями можно обратиться в <a href="https://t.me/hoesdown">Telegram</a>.
+    </footer>
+  </main>
+</body>
+</html>
