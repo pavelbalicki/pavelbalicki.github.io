@@ -1,2 +1,2 @@
-# pavelbalicki.github.io
+# pavelbalicki
 a website for Pavel Balicki.
